@@ -3,7 +3,7 @@
 *  **Support for platform specific configuration.** This would be on the form of platform name prefixed arguments to `Listener` constructors. Possible features include:
 
    *  Modify key presses on *Mac OSX*.
-   *  Prevent propagation of events on *Windows*.
+   *  Prevent propagation of events on *Windows*. **This has been implemented for mouse events.**
 
 *  **Support for simulating multi touch tablets.** This would be a new type of input device along *keyboard* and *mouse*. I have not yet looked in to whether this is actually supported on all platforms.
 
