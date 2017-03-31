@@ -1,5 +1,7 @@
 # Planned features
 
+*  **Support for checking whether keys are pressed in keyboard listener.** This missing functionality cannot be reliably implemented without hooking into the operating system.
+
 *  **Support for platform specific configuration.** This would be on the form of platform name prefixed arguments to `Listener` constructors. Possible features include:
 
    *  Modify key presses on *Mac OSX*. **This has been implemented.**
