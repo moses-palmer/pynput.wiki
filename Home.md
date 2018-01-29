@@ -1,5 +1,7 @@
 # Planned features
 
+*  **Support for detecting double clicks.** Some platforms provide this information, so it could be handled using `Quartz.CGEventGetIntegerValueField(event, Quartz.kCGMouseEventClickState)` on *OSX*.
+
 *  **Support for checking whether keys are pressed in keyboard listener.** This missing functionality cannot be reliably implemented without hooking into the operating system.
 
 *  **Support for platform specific configuration.** This would be on the form of platform name prefixed arguments to `Listener` constructors. Possible features include:
