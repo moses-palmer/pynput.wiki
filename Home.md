@@ -8,11 +8,6 @@
 
 *  **Support for checking whether keys are pressed in keyboard listener.** This missing functionality cannot be reliably implemented without hooking into the operating system.
 
-*  **Support for platform specific configuration.** This would be on the form of platform name prefixed arguments to `Listener` constructors. Possible features include:
-
-   *  Modify key presses on *Mac OSX*. **This has been implemented.**
-   *  Prevent propagation of events on *Windows*. **This has been implemented.**
-
 *  **Support for simulating multi touch tablets.** This would be a new type of input device along *keyboard* and *mouse*. I have not yet looked in to whether this is actually supported on all platforms.
 
 *  **Migration plan for Linux.** Since *X* will soon be replaced in some distributions, backends to support *Wayland* and *Mir* are required. This may unfortunately not be possible, since at least *Wayland* does not support any of the functionality required by *pynput* by default.
