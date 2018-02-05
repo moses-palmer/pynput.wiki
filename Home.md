@@ -1,5 +1,7 @@
 # Planned features
 
+*  **Platform agnostic support for suppressing events.** Currently this is supported in a platform specific manner for some platforms, but it should be part of the base feature set.
+
 *  **Support for detecting double clicks.** Some platforms provide this information, so it could be handled using `Quartz.CGEventGetIntegerValueField(event, Quartz.kCGMouseEventClickState)` on *OSX*.
 
 *  **Support for checking whether keys are pressed in keyboard listener.** This missing functionality cannot be reliably implemented without hooking into the operating system.
