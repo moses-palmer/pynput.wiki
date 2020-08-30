@@ -27,3 +27,7 @@
 
    *  Hotkeys are not suppressed from other applications, as normal desktop environment hotkeys are.
    *  The implementation has to maintain an internal keyboard state, which may become out of sync with the actual keyboard.
+
+*  **Handle multiple keyboard layouts on Windows.** *pynput* attempts to handle keyboard layout changes by means of the [`WM_INPUTLANGCHANGE`](https://docs.microsoft.com/en-us/windows/win32/winmsg/wm-inputlangchange) message, but it is delivered only to the *topmost affected window*.
+
+   *  [This](https://stackoverflow.com/questions/17907855/how-to-be-informed-when-user-changes-the-language-keyboard-layout-in-windows) *stackoverflow* question talks about it, and the accepted answer laments that implementing the required interface from *C* would be a hassle; doing it from *Python* would be even worse... The *pythoncom* library seems like a possible starting point, by it appears to be a difficult dependency to ship.
